@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "preinstall": "node scripts/check-config.js",
+    "preinstall": "node lib/init.js",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
